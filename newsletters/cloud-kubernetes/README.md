@@ -4,6 +4,7 @@
 
 ## 2026
 
+- [15/12/2026 — Cloud + Kubernetes — Resumo semanal](2026/2026-12-15.md)
 - [08/12/2026 — Cloud + Kubernetes — Resumo semanal](2026/2026-12-08.md)
 - [01/12/2026 — Cloud + Kubernetes — Resumo semanal](2026/2026-12-01.md)
 - [24/11/2026 — Cloud + Kubernetes — Resumo semanal](2026/2026-11-24.md)
