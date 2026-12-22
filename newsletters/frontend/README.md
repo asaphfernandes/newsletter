@@ -4,6 +4,7 @@
 
 ## 2026
 
+- [22/12/2026 — Front-end — Resumo semanal](2026/2026-12-22.md)
 - [15/12/2026 — Front-end — Resumo semanal](2026/2026-12-15.md)
 - [08/12/2026 — Front-end — Resumo semanal](2026/2026-12-08.md)
 - [01/12/2026 — Front-end — Resumo semanal](2026/2026-12-01.md)
