@@ -4,6 +4,7 @@
 
 ## 2026
 
+- [24/12/2026 — Economia + Reforma + Investimentos — Resumo semanal](2026/2026-12-24.md)
 - [17/12/2026 — Economia + Reforma + Investimentos — Resumo semanal](2026/2026-12-17.md)
 - [10/12/2026 — Economia + Reforma + Investimentos — Resumo semanal](2026/2026-12-10.md)
 - [03/12/2026 — Economia + Reforma + Investimentos — Resumo semanal](2026/2026-12-03.md)
