@@ -4,6 +4,7 @@
 
 ## 2026
 
+- [25/12/2026 — Engenharia e Arquitetura — Resumo](2026/2026-12-25.md)
 - [23/12/2026 — Engenharia e Arquitetura — Resumo](2026/2026-12-23.md)
 - [21/12/2026 — Engenharia e Arquitetura — Resumo](2026/2026-12-21.md)
 - [18/12/2026 — Engenharia e Arquitetura — Resumo](2026/2026-12-18.md)
