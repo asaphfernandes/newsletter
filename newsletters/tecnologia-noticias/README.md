@@ -4,6 +4,8 @@
 
 ## 2026
 
+- [24/12/2026 — Tecnologia e Notícias — Resumo semanal](2026/2026-12-24.md)
+
 - [17/12/2026 — Tecnologia e Notícias — Resumo semanal](2026/2026-12-17.md)
 
 - [10/12/2026 — Tecnologia e Notícias — Resumo semanal](2026/2026-12-10.md)
