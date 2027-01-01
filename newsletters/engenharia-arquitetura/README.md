@@ -2,6 +2,10 @@
 
 [Prompt](prompt.md)
 
+## 2027
+
+- [01/01/2027 — Engenharia e Arquitetura — Resumo](2027/2027-01-01.md)
+
 ## 2026
 
 - [30/12/2026 — Engenharia e Arquitetura — Resumo](2026/2026-12-30.md)
